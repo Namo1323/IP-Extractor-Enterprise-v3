@@ -1,0 +1,28 @@
+
+QWidget {
+    background: #f1f5f9;
+    color: black;
+    font-size: 14px;
+    font-family: Segoe UI;
+}
+
+QTextEdit, QListWidget, QComboBox, QLineEdit {
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+QPushButton {
+    background: #2563eb;
+    color: white;
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: bold;
+}
+
+#title {
+    font-size: 30px;
+    font-weight: bold;
+    padding: 15px;
+}
